@@ -14,7 +14,10 @@
 | Author | Lello Molinario |
 | Supervisor | Davide Maiorca |
 | Co-advisor | Silvia Lucia Sanna |
-| Repository role | Final frozen research artifact supporting the MSc thesis |
+| Thesis status | Defended in November 2026 |
+| Repository role | Public research artifact preserving the completed MSc thesis |
+
+The thesis has been defended. Subsequent documentation maintenance does not change the frozen experimental record or imply a new experimental release.
 
 ## Artifact Purpose
 
