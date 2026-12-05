@@ -36,6 +36,10 @@ docs/
     └── tesi.bib
 ```
 
+## Post-defense maintenance
+
+The thesis was defended in November 2026. The public documentation may be maintained to improve navigation, citation and reproducibility without altering the historical thesis source or frozen experimental record. Contributions follow [CONTRIBUTING.md](../CONTRIBUTING.md).
+
 ## Thesis Authority
 
 The only current thesis source is:
