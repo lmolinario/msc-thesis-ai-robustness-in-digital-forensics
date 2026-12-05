@@ -19,7 +19,7 @@ High accuracy on clean images does not necessarily imply reliable performance in
 
 The repository accompanies the MSc thesis *Evaluating the Robustness of AI-Based Forensic Tools under Adversarial and Anti-Forensic Attacks*, defended in November 2026 at the University of Cagliari (Computer Engineering, Cybersecurity and Artificial Intelligence).
 
-The study evaluates three white-box classifiers and six configurations of four commercial black-box systems using a common frozen experimental protocol. The FAIRLab methodology connects human-validated corpus construction, controlled evaluation, observable outputs, error analysis and artifact traceability. It is a methodological contribution, not a classifier, product certification or universal ranking.
+The study evaluates three white-box classifiers and six configurations of four commercial black-box systems using a common frozen experimental protocol. The experimental methodology connects human-validated corpus construction, controlled evaluation, observable outputs, error analysis and artifact traceability. It is a methodological contribution, not a classifier, product certification or universal ranking.
 
 | Research artifact | Scope |
 |---|---:|
