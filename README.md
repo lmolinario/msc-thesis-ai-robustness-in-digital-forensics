@@ -91,6 +91,23 @@ This repository supports public inspection of the scientific record, code, froze
 | Request authorized data access | [Data access policy](docs/artifact/DATA_ACCESS.md) |
 | Inspect integrity records | [Archive checksums](docs/artifact/CONTROLLED_ARTIFACT_CHECKSUMS.sha256) |
 
+### Quick start: public artifact audit
+
+Clone the public repository and run the lightweight structural and reporting
+checks from its root (Python 3.11 is used in CI):
+
+```bash
+git clone https://github.com/lmolinario/msc-thesis-ai-robustness-in-digital-forensics.git
+cd msc-thesis-ai-robustness-in-digital-forensics
+python results/scripts/23_validate_results_artifacts.py
+python results/scripts/24_audit_reporting_asset_usage.py --strict
+python tools/latex/audit_latex_images_used.py --main docs/LatexThesis/main.tex
+```
+
+These checks do not require access to the controlled image archives or licensed
+commercial tools. For additional prerequisites and platform-specific commands,
+see the environment and reproducibility guides above.
+
 For a local documentation and artifact audit, consult the existing cross-platform helpers in [tools](tools/README.md) and the [audit record](docs/maintenance/ACADEMIC_REPOSITORY_AUDIT.md). The CI badge reflects the repository audit workflow only; it is not an independent replication or forensic certification.
 
 ## Repository layout
@@ -113,6 +130,8 @@ tools/             Repository and LaTeX audit utilities
 If you use this research artifact, please cite the original thesis:
 
 > Molinario, L. (2026). *Evaluating the Robustness of AI-Based Forensic Tools under Adversarial and Anti-Forensic Attacks*. Master's thesis, University of Cagliari.
+
+The [public thesis defense presentation repository](https://github.com/lmolinario/Molinario_Thesis_Defense_2026) is supplementary material, not the authoritative experimental record.
 
 GitHub citation metadata is provided in [CITATION.cff](CITATION.cff). For reproducible software references, specify the exact tag or commit used.
 
