@@ -4,7 +4,18 @@ This file records repository-level states relevant to thesis auditability,
 reproducibility, minimization, and release management. It does not enumerate
 every intermediate editing commit.
 
-## Unreleased — Thesis/Repository Consistency Audit
+## 2026-12-05 — Post-defense documentation maintenance
+
+- Reorganized the public README around research questions, findings, artifact
+  navigation, controlled reproducibility and academic citation.
+- Recorded the November 2026 thesis defense and distinguished ongoing
+  documentation maintenance from historical experimental snapshots.
+- Added a preferred thesis citation and contribution guidance for preserving
+  research integrity and controlled-data boundaries.
+- No changes to the thesis source, experimental data, code, predictions,
+  metrics, checkpoints, or existing release tags.
+
+## Historical — Thesis/Repository Consistency Audit
 
 ### Thesis pre-commit revision (2026-11-07)
 
