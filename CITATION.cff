@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite it as described below."
+message: "If you use this research artifact, cite the original thesis and identify the repository tag or commit used."
 title: "Evaluating the Robustness of AI-Based Forensic Tools under Adversarial and Anti-Forensic Attacks"
 type: software
 authors:
@@ -21,3 +21,14 @@ keywords:
   - operational robustness
   - forensic tool validation
   - reproducible research
+preferred-citation:
+  type: thesis
+  title: "Evaluating the Robustness of AI-Based Forensic Tools under Adversarial and Anti-Forensic Attacks"
+  authors:
+    - family-names: Molinario
+      given-names: Lello
+  year: 2026
+  institution:
+    name: University of Cagliari
+  thesis-type: Master's thesis
+  url: "https://github.com/lmolinario/msc-thesis-ai-robustness-in-digital-forensics"
